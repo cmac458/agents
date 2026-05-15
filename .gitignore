@@ -1,0 +1,7 @@
+.env
+persona_config.json
+account_growth.json
+venv/
+__pycache__/
+*.pyc
+.DS_Store
